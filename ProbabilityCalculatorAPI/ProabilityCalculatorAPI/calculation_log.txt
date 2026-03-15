@@ -1,0 +1,14 @@
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed CombinedWith operation with inputs: 0.6, 0.7. Result: 0.42
+Performed Either operation with inputs: 0.5, 0.1. Result: 0.5499999999999999
+Performed Either operation with inputs: 0.1, 0.1. Result: 0.19
+Performed Either operation with inputs: 0.5, 0.5. Result: 0.75
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed Either operation with inputs: 0.5, 0.5. Result: 0.75
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed CombinedWith operation with inputs: 0.5, 0.5. Result: 0.25
+Performed CombinedWith operation with inputs: 1, 1. Result: 1
+Performed CombinedWith operation with inputs: 0.1, 0.1. Result: 0.010000000000000002
+Performed CombinedWith operation with inputs: 0.2, 0.5. Result: 0.1

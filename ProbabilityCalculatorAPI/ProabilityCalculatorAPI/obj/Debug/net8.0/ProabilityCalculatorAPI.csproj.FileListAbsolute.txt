@@ -1,0 +1,70 @@
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\appsettings.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.staticwebassets.endpoints.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.exe
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.deps.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.runtimeconfig.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.pdb
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.csproj.AssemblyReference.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.AssemblyInfoInputs.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.AssemblyInfo.cs
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.csproj.CoreCompileInputs.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\scopedcss\bundle\ProabilityCalculatorAPI.styles.css
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\Proabili.07286ADF.Up2Date
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\refint\ProabilityCalculatorAPI.dll
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.pdb
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.genruntimeconfig.cache
+D:\Probability -Calculator\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ref\ProabilityCalculatorAPI.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\appsettings.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.staticwebassets.endpoints.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.exe
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.deps.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.runtimeconfig.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\ProabilityCalculatorAPI.pdb
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.csproj.AssemblyReference.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.AssemblyInfoInputs.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.AssemblyInfo.cs
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.csproj.CoreCompileInputs.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\scopedcss\bundle\ProabilityCalculatorAPI.styles.css
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\Proabili.07286ADF.Up2Date
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\refint\ProabilityCalculatorAPI.dll
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.pdb
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ProabilityCalculatorAPI.genruntimeconfig.cache
+D:\ProbabilityCalculatorProject\ProabilityCalculatorAPI\ProabilityCalculatorAPI\obj\Debug\net8.0\ref\ProabilityCalculatorAPI.dll

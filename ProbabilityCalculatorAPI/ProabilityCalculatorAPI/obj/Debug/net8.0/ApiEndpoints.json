@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "ProabilityCalculatorAPI.Controllers.ProbabiltyCalulatorController",
+    "Method": "CalculateProbability",
+    "RelativePath": "api/v1/investment/probabilty-calculator/calculate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "probabilityDetails",
+        "Type": "ProabilityCalculatorAPI.Models.ProbabilityDetails",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

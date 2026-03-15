@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\probabilitycalculatorapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\probabilitycalculatorapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\services\\probabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\services\\probabilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\probabilitycalculatortest\\calculatortest\\probabilityservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|solutionrelative:probabilitycalculatortest\\calculatortest\\probabilityservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\services\\iprobabilityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\services\\iprobabilityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\probabilitycalculatortest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|solutionrelative:probabilitycalculatortest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\probabilitycalculatortest\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97E51D0B-0B51-4122-86DD-591A5FEA280F}|ProbabilityCalculatorTest\\ProbabilityCalculatorTest.csproj|solutionrelative:probabilitycalculatortest\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\controllers\\probabilitycalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\controllers\\probabilitycalculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\calculation_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\calculation_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\logger\\calculationlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\logger\\calculationlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\models\\probabilityenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\models\\probabilityenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\models\\probabilitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\models\\probabilitydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|d:\\probabilitycalculatorproject\\proabilitycalculatorapi\\proabilitycalculatorapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96662A80-3C1F-4864-A31F-3DC68E727432}|ProabilityCalculatorAPI\\ProabilityCalculatorAPI.csproj|solutionrelative:proabilitycalculatorapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 135,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProbabilityCalculatorAPI.csproj",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\ProbabilityCalculatorAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T15:33:38.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProbabilityServiceTest.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\CalculatorTest\\ProbabilityServiceTest.cs",
+              "RelativeDocumentMoniker": "ProbabilityCalculatorTest\\CalculatorTest\\ProbabilityServiceTest.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\CalculatorTest\\ProbabilityServiceTest.cs",
+              "RelativeToolTip": "ProbabilityCalculatorTest\\CalculatorTest\\ProbabilityServiceTest.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:02:52.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "ProbabilityCalculatorTest\\MSTestSettings.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\MSTestSettings.cs",
+              "RelativeToolTip": "ProbabilityCalculatorTest\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:59:30.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\Test1.cs",
+              "RelativeDocumentMoniker": "ProbabilityCalculatorTest\\Test1.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProbabilityCalculatorTest\\Test1.cs",
+              "RelativeToolTip": "ProbabilityCalculatorTest\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:59:20.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "calculation_log.txt",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\calculation_log.txt",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\calculation_log.txt",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\calculation_log.txt",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\calculation_log.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-14T14:35:53.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CalculationLogger.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Logger\\CalculationLogger.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Logger\\CalculationLogger.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Logger\\CalculationLogger.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Logger\\CalculationLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:26:19.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T06:23:12.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\appsettings.Development.json",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\appsettings.Development.json",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T06:22:19.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProbabilityService.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Services\\ProbabilityService.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Services\\ProbabilityService.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Services\\ProbabilityService.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Services\\ProbabilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:52:15.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProbabilityEnum.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Models\\ProbabilityEnum.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Models\\ProbabilityEnum.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Models\\ProbabilityEnum.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Models\\ProbabilityEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:45:27.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProbabilityDetails.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Models\\ProbabilityDetails.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Models\\ProbabilityDetails.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Models\\ProbabilityDetails.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Models\\ProbabilityDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:41:48.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProbabilityServices.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Services\\IProbabilityServices.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Services\\IProbabilityServices.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Services\\IProbabilityServices.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Services\\IProbabilityServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:39:18.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProbabilityCalculatorController.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Controllers\\ProbabilityCalculatorController.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Controllers\\ProbabilityCalculatorController.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Controllers\\ProbabilityCalculatorController.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Controllers\\ProbabilityCalculatorController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:23:39.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\appsettings.json",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\appsettings.json",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T05:23:31.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ProabilityCalculatorAPI\\Program.cs",
+              "ToolTip": "D:\\ProbabilityCalculatorProject\\ProabilityCalculatorAPI\\ProabilityCalculatorAPI\\Program.cs",
+              "RelativeToolTip": "ProabilityCalculatorAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T05:22:37.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

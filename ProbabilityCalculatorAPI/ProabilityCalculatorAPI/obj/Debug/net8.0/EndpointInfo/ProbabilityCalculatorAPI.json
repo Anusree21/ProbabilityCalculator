@@ -1,0 +1,69 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ProbabilityCalculatorAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/v1/investment/probabilty-calculator/calculate": {
+      "post": {
+        "tags": [
+          "ProbabiltyCalulator"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProbabilityDetails"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProbabilityDetails"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProbabilityDetails"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ProbabilityDetails": {
+        "type": "object",
+        "properties": {
+          "probabilityValueA": {
+            "type": "number",
+            "format": "double"
+          },
+          "probabilityValueB": {
+            "type": "number",
+            "format": "double"
+          },
+          "operationType": {
+            "$ref": "#/components/schemas/ProbabilityFunctionType"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProbabilityFunctionType": {
+        "enum": [
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  }
+}
